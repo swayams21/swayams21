@@ -1,7 +1,7 @@
 <!-- Swayamsiddha Savekar | GitHub Profile README -->
 
 <h1 align="center">Hi there 👋, I'm <strong>Swayamsiddha Savekar</strong></h1>
-<h3 align="center">☁️ AWS & DevOps Learner | Future Cloud Engineer | Passionate about building in the cloud</h3>
+<h3 align="center">☁️ AWS & DevOps Learner | Passionate about building in the cloud</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/swayamsiddha-savekar-461468322" target="_blank">
@@ -19,8 +19,8 @@
 Hi! I'm **Swayamsiddha Savekar**, an aspiring **Cloud & DevOps Engineer** passionate about cloud computing, automation, and continuous learning.
 
 🌱 I’m currently learning and practicing:
-- ☁️ **AWS Services** – EC2, S3, IAM, VPC  
-- 🐳 **DevOps Tools** – Git, Docker, Jenkins, Terraform  
+- ☁️ **AWS Services** – EC2, S3, IAM, VPC, Lamda, Cloud Formation, RDS, Route 53, Elastic Beanstalk, cloudwatch 
+- 🐳 **DevOps Tools** – Git, Docker, Jenkins, Terraform, Kubernetes, Ansible
 - 🔧 **CI/CD Pipelines** – automation with GitHub Actions & Jenkins  
 - 🐧 **Linux** and basic scripting for system management
 
